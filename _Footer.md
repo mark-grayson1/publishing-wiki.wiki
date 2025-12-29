@@ -1,1 +1,1 @@
-You can contact me at <a class="text-secondary" href="https://www.linkedin.com/in/mark-grayson-89666432b/">LinkedIn Profile</a>.
+You can contact me at my <a class="text-secondary" href="https://www.linkedin.com/in/mark-grayson-89666432b/">LinkedIn Profile</a>.
