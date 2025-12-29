@@ -1,1 +1,1 @@
-Welcome to the publishing-wiki wiki!
+Welcome to the wiki!
