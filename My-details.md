@@ -1,10 +1,10 @@
 # Details
 
 
-| Name                           | Value                                 |
-| ------------------------------ | ------------------------------------- |
-| **Favorite Food**              | pizza                                 |
-| **Favorite Music Genre**       | pop, rock                             |
-| **Hobby/Pastime**              | running                               |
-| **Favorite Book**              | We solve murders by Richard Osman     |
-| **Favorite Footwear**          | trainers                              |
+| Name                            | Value                                 |
+| ------------------------------- | ------------------------------------- |
+| **Favourite Food**              | pizza                                 |
+| **Favourite Music Genre**       | pop, rock                             |
+| **Hobby/Pastime**               | running                               |
+| **Favourite Book**              | We solve murders by Richard Osman     |
+| **Favourite Footwear**          | trainers                              |
